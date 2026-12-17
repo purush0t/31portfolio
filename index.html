@@ -1,49 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Purushothaman | Computational Biologist & Digital Artist</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purushothaman | Computational Biologist & Digital Artist</title>
+  <meta name="description" content="Purushothaman (denji): computational biologist and digital artist who loves computers and electronics.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Purushothaman | Computational Biologist & Digital Artist">
+  <meta property="og:description" content="Computational biologist and low-key digital artist.">
+  <meta property="og:image" content="pictures/pfp.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%23ec4899' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>/* set theme before first paint to avoid a flash */try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"day":"night")}catch(e){}</script>
 </head>
-<body class="bg-neutral-900 text-gray-200 flex items-center justify-center min-h-screen p-4">
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="grass" aria-hidden="true"></canvas>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle day and night mode"><span class="sun">&#9728;&#xFE0E;</span><span class="moon">&#9790;</span></button>
 
-    <!-- Main container for the entire portfolio content -->
-    <div id="portfolio-container" class="w-full max-w-2xl mx-auto flex flex-col items-center justify-center text-center">
+  <main class="card">
+    <p class="prompt" aria-hidden="true"><span class="accent">~/denji</span> $ whoami</p>
 
-        <!-- Container for the profile picture, initially hidden -->
-        <div id="pfp-container" class="fade-in mb-6">
-            <img src="pictures/pfp.png" 
-                 alt="pfp"
-                 class="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-pink-500 shadow-lg shadow-pink-500/20"
-                 onerror="this.onerror=null;this.src='https://placehold.co/150x150/EC4899/FFFFFF?text=P';">
-        </div>
 
-        <!-- Container for the animated modern text -->
-        <div class="w-full mb-8">
-            <h1 id="intro-text" class="text-2xl md:text-3xl lg:text-4xl text-gray-100 font-bold leading-tight typing"></h1>
-        </div>
+    <h1>Purushothaman <span class="alias">a.k.a. denji</span></h1>
+    <p class="role">Computational Biologist &middot; Digital Artist</p>
 
-        <!-- Container for the links, initially hidden and disabled -->
-        <div id="links-container" class="fade-in flex flex-col sm:flex-row gap-4 pointer-events-none">
-            <a href="#" id="resume-link" class="bg-pink-500 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-pink-600 transition-all duration-300 transform hover:scale-105">
-                📄 Resume
-            </a>
-            <a href="#" id="github-link" class="bg-neutral-800 text-gray-200 font-bold py-3 px-6 rounded-lg shadow-md hover:bg-neutral-700 transition-all duration-300 transform hover:scale-105">
-                💻 GitHub
-            </a>
-            <a href="#" id="insta-link" class="bg-neutral-800 text-gray-200 font-bold py-3 px-6 rounded-lg shadow-md hover:bg-neutral-700 transition-all duration-300 transform hover:scale-105">
-                🎨 Art 
-            </a>
-        </div>
+    <p id="bio" class="bio">I'm a computational biologist and a low-key digital artist who loves computers and electronics.</p>
 
-    </div>
+    <nav class="links" aria-label="Links">
+      <a class="btn primary" href="https://drive.google.com/file/d/1UiLGY_pZ3waIdIU1C_GJCpGcgdvso13cCUBLsoJz9cM/preview" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="https://github.com/purush0t" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.artstation.com/d3nj1" target="_blank" rel="noopener">Art</a>
+    </nav>
 
-    <script src="script.js"></script>
+  </main>
 
+  <script src="script.js" defer></script>
 </body>
 </html>
